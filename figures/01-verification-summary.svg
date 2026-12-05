@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1330" viewBox="0 0 1800 1330">
+<rect width="1800" height="1330" fill="#101E2B"/>
+<rect x="64" y="49" width="8" height="29" rx="0" fill="#75E4CA"/>
+<text x="90" y="68.75" fill="#75E4CA" font-family="DejaVu Sans, sans-serif" font-size="25" font-weight="700">VOLMAX STUDIO LAB</text>
+<text x="1180" y="67.01" fill="#BAC7D0" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="400">INDEPENDENT VERIFICATION / libmodbus</text>
+<text x="64" y="162.66" fill="#F5F3EC" font-family="DejaVu Sans, sans-serif" font-size="54" font-weight="700">libmodbus v3.2.0: what was verified</text>
+<text x="66" y="216.96" fill="#BAC7D0" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="400">Bounded model checking (CBMC 6.11.0) on unmodified C source + gcc ASan/UBSan runtime checks</text>
+<text x="84" y="277.80" fill="#BAC7D0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">CHECK</text>
+<text x="330" y="277.80" fill="#BAC7D0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">PROPERTY</text>
+<text x="1090" y="277.80" fill="#BAC7D0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">PROPERTIES</text>
+<text x="1290" y="277.80" fill="#BAC7D0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">FAILED</text>
+<text x="1500" y="277.80" fill="#BAC7D0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">RESULT</text>
+<rect x="64" y="305" width="1672" height="68" rx="8" fill="#1B2C3B"/>
+<text x="84" y="343.96" fill="#F5F3EC" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="700">OBL-1</text>
+<text x="330" y="344.17" fill="#BAC7D0" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="400">Float wire encoding, all 4 byte orders</text>
+<text x="1090" y="344.17" fill="#F5F3EC" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="400">188</text>
+<text x="1290" y="344.17" fill="#75E4CA" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="400">0</text>
+<text x="1500" y="343.96" fill="#75E4CA" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="700">VERIFIED</text>
+<rect x="64" y="383" width="1672" height="68" rx="8" fill="#101E2B"/>
+<text x="84" y="421.96" fill="#F5F3EC" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="700">OBL-2</text>
+<text x="330" y="422.17" fill="#BAC7D0" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="400">Bit/byte packing bounds</text>
+<text x="1090" y="422.17" fill="#F5F3EC" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="400">51</text>
+<text x="1290" y="422.17" fill="#75E4CA" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="400">0</text>
+<text x="1500" y="421.96" fill="#75E4CA" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="700">VERIFIED</text>
+<rect x="64" y="461" width="1672" height="68" rx="8" fill="#1B2C3B"/>
+<text x="84" y="499.96" fill="#F5F3EC" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="700">OBL-3</text>
+<text x="330" y="500.17" fill="#BAC7D0" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="400">modbus_reply() memory safety, TCP framing</text>
+<text x="1090" y="500.17" fill="#F5F3EC" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="400">1,514</text>
+<text x="1290" y="500.17" fill="#75E4CA" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="400">0</text>
+<text x="1500" y="499.96" fill="#75E4CA" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="700">VERIFIED</text>
+<rect x="64" y="539" width="1672" height="68" rx="8" fill="#101E2B"/>
+<text x="84" y="577.96" fill="#F5F3EC" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="700">OBL-4</text>
+<text x="330" y="578.17" fill="#BAC7D0" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="400">modbus_reply_exception(), request of 8+ bytes</text>
+<text x="1090" y="578.17" fill="#F5F3EC" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="400">412</text>
+<text x="1290" y="578.17" fill="#75E4CA" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="400">0</text>
+<text x="1500" y="577.96" fill="#75E4CA" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="700">VERIFIED</text>
+<rect x="64" y="617" width="1672" height="68" rx="8" fill="#1B2C3B"/>
+<text x="84" y="655.96" fill="#F5F3EC" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="700">OBL-5</text>
+<text x="330" y="656.17" fill="#BAC7D0" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="400">Control: deliberate overflow must be caught</text>
+<text x="1090" y="656.17" fill="#F5F3EC" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="400">16</text>
+<text x="1290" y="656.17" fill="#75E4CA" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="400">1</text>
+<text x="1500" y="655.96" fill="#75E4CA" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="700">CAUGHT</text>
+<rect x="64" y="695" width="1672" height="68" rx="8" fill="#101E2B"/>
+<text x="84" y="733.96" fill="#F5F3EC" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="700">OBL-6</text>
+<text x="330" y="734.17" fill="#BAC7D0" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="400">API boundary: concrete 6-byte request</text>
+<text x="1090" y="734.17" fill="#F5F3EC" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="400">373</text>
+<text x="1290" y="734.17" fill="#FFA68C" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="400">2</text>
+<text x="1500" y="733.96" fill="#FFA68C" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="700">BOUNDARY</text>
+<rect x="64" y="800" width="1672" height="150" rx="12" fill="#1B2C3B"/>
+<text x="90" y="859.76" fill="#75E4CA" font-family="DejaVu Sans, sans-serif" font-size="44" font-weight="700">12 / 12</text>
+<text x="330" y="852.75" fill="#F5F3EC" font-family="DejaVu Sans, sans-serif" font-size="25" font-weight="400">runtime cases passed under ASan + UBSan, 384 concrete assertions</text>
+<text x="90" y="910.38" fill="#BAC7D0" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="400">Instrumentation control: a deliberate heap-buffer-overflow is detected (sanitizers are live).</text>
+<text x="68" y="1006.33" fill="#F5F3EC" font-family="DejaVu Sans, sans-serif" font-size="27" font-weight="700">No memory-safety or undefined-behaviour defect found within the verified scope.</text>
+<text x="68" y="1052.38" fill="#BAC7D0" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="400">OBL-6: modbus_reply_exception() takes no length argument. Verified safe for requests of 8+ bytes (OBL-4);</text>
+<text x="68" y="1087.38" fill="#BAC7D0" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="400">a concrete 6-byte request read out of bounds (src/modbus.c:1282-1283). API caller precondition boundary.</text>
+<text x="68" y="1136.59" fill="#BAC7D0" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="400">Bounded verification of C source semantics. Not compiled-binary equivalence, not RTU/socket I/O, not IEC 61508/62443.</text>
+<rect x="64" y="1190" width="1672" height="2" rx="0" fill="#3B5061"/>
+<text x="64" y="1230.59" fill="#BAC7D0" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="400">Independent review: VERIFIED WITH LIMITATIONS  •  0 critical, 0 major findings  •  Upstream commit a9b025d1</text>
+<text x="64" y="1265.80" fill="#BAC7D0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400">Public summary  •  Derived from a private verification study, 22 Nov 2026  •  Values from frozen evidence</text>
+</svg>

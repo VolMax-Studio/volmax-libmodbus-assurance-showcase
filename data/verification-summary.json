@@ -1,0 +1,119 @@
+{
+  "description": "Summary of the VolMax verification of libmodbus v3.2.0. Values copied from frozen private evidence (22 Nov 2026); nothing re-executed.",
+  "upstream": {
+    "repository": "https://github.com/stephane/libmodbus",
+    "tag": "v3.2.0",
+    "commit": "a9b025d12289855490b10d77461c99e001abfc0f",
+    "license": "LGPL-2.1-or-later",
+    "files_checked": [
+      "src/modbus.c",
+      "src/modbus-data.c"
+    ]
+  },
+  "tools": {
+    "model_checker": "CBMC 6.11.0",
+    "runtime": "gcc 13.3.0 with -fsanitize=address,undefined"
+  },
+  "bounded_model_checking": [
+    {
+      "id": "CBMC-OBL-1",
+      "property": "IEEE-754 float wire encoding/decoding: no undefined behaviour, bit-exact round trip, byte orders abcd/dcba/badc/cdab",
+      "properties_checked": 188,
+      "properties_failed": 0,
+      "result": "VERIFICATION_SUCCESSFUL",
+      "expected": "VERIFICATION_SUCCESSFUL",
+      "matched_expected": true,
+      "failures": []
+    },
+    {
+      "id": "CBMC-OBL-2",
+      "property": "Bit/byte packing helpers: bounds safety and round trip",
+      "properties_checked": 51,
+      "properties_failed": 0,
+      "result": "VERIFICATION_SUCCESSFUL",
+      "expected": "VERIFICATION_SUCCESSFUL",
+      "matched_expected": true,
+      "failures": []
+    },
+    {
+      "id": "CBMC-OBL-3",
+      "property": "modbus_reply() over Modbus TCP: memory safety and response framing, all 256 function codes",
+      "properties_checked": 1514,
+      "properties_failed": 0,
+      "result": "VERIFICATION_SUCCESSFUL",
+      "expected": "VERIFICATION_SUCCESSFUL",
+      "matched_expected": true,
+      "failures": []
+    },
+    {
+      "id": "CBMC-OBL-4",
+      "property": "modbus_reply_exception() with a request of at least 8 bytes: memory safety and 9-byte exception framing",
+      "properties_checked": 412,
+      "properties_failed": 0,
+      "result": "VERIFICATION_SUCCESSFUL",
+      "expected": "VERIFICATION_SUCCESSFUL",
+      "matched_expected": true,
+      "failures": []
+    },
+    {
+      "id": "CBMC-OBL-5",
+      "property": "Control: a deliberate 1-byte overflow (nb_bits=9 into dest[8]) must be reported",
+      "properties_checked": 16,
+      "properties_failed": 1,
+      "result": "VERIFICATION_FAILED",
+      "expected": "VERIFICATION_FAILED",
+      "matched_expected": true,
+      "failures": [
+        {
+          "upstream_file": "src/modbus-data.c",
+          "line": 52,
+          "check": "pointer outside object bounds"
+        }
+      ]
+    },
+    {
+      "id": "CBMC-OBL-6",
+      "property": "API boundary: modbus_reply_exception() with a 6-byte request",
+      "properties_checked": 373,
+      "properties_failed": 2,
+      "result": "VERIFICATION_FAILED",
+      "expected": "VERIFICATION_FAILED",
+      "matched_expected": true,
+      "failures": [
+        {
+          "upstream_file": "src/modbus.c",
+          "line": 1282,
+          "check": "pointer outside object bounds"
+        },
+        {
+          "upstream_file": "src/modbus.c",
+          "line": 1283,
+          "check": "pointer outside object bounds"
+        }
+      ]
+    }
+  ],
+  "runtime": {
+    "cases_passed": 12,
+    "cases_total": 12,
+    "concrete_assertions": 384,
+    "sanitizer_control_detected": true,
+    "case_groups": {
+      "float encoding": 56,
+      "bit packing": 291,
+      "modbus_reply": 23,
+      "modbus_reply_exception": 14
+    }
+  },
+  "conclusion": {
+    "memory_safety_or_ub_defects_found_in_scope": 0,
+    "api_precondition_boundaries_characterized": 1
+  },
+  "independent_review": {
+    "verdict": "VERIFIED WITH LIMITATIONS",
+    "critical": 0,
+    "major": 0,
+    "minor": 2,
+    "notes": 3
+  }
+}
