@@ -10,4 +10,4 @@ This public summary was prepared on 5 December 2026. It contains no new results.
 
 Every number in `README.md`, the figure and `data/verification-summary.json` is copied from those two records. The property descriptions are summaries written for this package. The private repository and its evidence were not modified.
 
-**Deliberately not included:** verification harnesses and their construction, obligation specifications, preregistration, reproduction and provenance automation, internal tests, and the full independent review report. These remain private. As a result, this package is a results summary and not an independently reproducible verification package.
+**Deliberately not included:** verification harnesses and their construction, obligation specifications, preregistration, reproduction and provenance automation, internal tests, and the full internal adversarial review report. These remain private. As a result, this package is a results summary and not an independently reproducible verification package.
