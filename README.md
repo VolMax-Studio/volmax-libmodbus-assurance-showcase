@@ -46,7 +46,7 @@ Checks enabled: array bounds, pointer validity, signed overflow, division by zer
 
 An instrumentation control confirmed that the sanitizers were active: a deliberate heap-buffer-overflow was detected.
 
-An independent review of the study returned **VERIFIED WITH LIMITATIONS**, with 0 critical and 0 major findings (two minor documentation and hygiene findings).
+An internal adversarial review, conducted read-only by a separate AI agent within VolMax Studio Lab, returned **VERIFIED WITH LIMITATIONS**, with 0 critical and 0 major findings (two minor documentation and hygiene findings). This was not an external independent review or peer review.
 
 ## Limits of these conclusions
 
